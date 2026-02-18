@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "HKT Ticket Bot",
+  "version": "1.0",
+  "description": "Automate ticket purchasing on HKT Ticketing",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://hkt.hkticketing.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://hkt.hkticketing.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
